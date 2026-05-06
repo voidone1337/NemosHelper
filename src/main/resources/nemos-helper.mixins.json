@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "mx",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "bX8t",
+    "cX9k"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nemoshelper",
+  "version": "${version}",
+  "name": "NemosHelper",
+  "icon": "icon.png",
+  "description": "Combat automation and interaction utility with ghost HUD.",
+  "authors": [
+    "Nemo"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/nemoshelper"
+  },
+  "license": "Custom",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nemo.helper.NemosHelper"
+    ]
+  },
+  "mixins": [
+    "nemos-helper.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
